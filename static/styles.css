@@ -1,0 +1,47 @@
+:root{
+    color-scheme: light dark;
+    --light-bg: white;
+    --light-color: black;
+    --dark-bg: #4F4F4F
+    --dark-color:
+}
+
+body{
+    font-family: verdana;
+    font-size: 18px;
+    background-color: #4F4F4F;
+}
+
+h1{
+    color: #FFFFFF;
+    font-size: 28px;
+}
+
+p{
+    color: #FFFFFF;
+    font-size: 16px
+}
+nav {
+  background-color: #333;
+  overflow: hidden;
+}
+
+nav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+nav a:hover {
+  background-color: #FFFFFF;
+  color: black;
+}
+
+nav a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
