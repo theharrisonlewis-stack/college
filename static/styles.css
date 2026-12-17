@@ -1,10 +1,3 @@
-:root{
-    color-scheme: light dark;
-    --light-bg: white;
-    --light-color: black;
-    --dark-bg: #4F4F4F
-    --dark-color:
-}
 
 body{
     font-family: verdana;
@@ -22,8 +15,14 @@ p{
     font-size: 16px
 }
 nav {
-  background-color: #333;
-  overflow: hidden;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 1%;
+    background-color: #3F7FFF;
+    box-sizing: border-box;
 }
 
 nav a {
@@ -45,3 +44,45 @@ nav a.active {
   color: white;
 }
 
+.box {
+    display: flex;
+    width: 90%;
+    border: 4px solid green;
+    padding: 2%;
+    margin: 2%;
+    background-color: #3F7FFF;
+    gap: 2%;
+    border-radius: 8px;
+}
+
+.item {
+    border: 2px solid black;
+    flex: 1;
+    padding: 2%;
+    background-color: grey;
+    border-radius: 8px;
+}
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 150px;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    color: black;
+    display: flex;
+}
+
+.dropdown-content a:hover {
+    background-color: lightgrey;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
